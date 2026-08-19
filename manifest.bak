@@ -12,10 +12,13 @@
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <null name="build"/>
+  <value name="build">1</value>
   <null name="description"/>
   <value name="created_date">19-08-2026 07:15:19 GMT</value>
   <null name="extendedProperties"/>
-  <value name="target_server_version">11.1.0.0</value>
+  <null name="target_server_version"/>
   <value name="isProjectPackage">true</value>
+  <value name="lastUpdated">2026-08-19T07:15:23.391383975Z</value>
+  <value name="wmProjectId">fl050709d2315d49f9f6740c</value>
+  <value name="creator">Sourabh Harkawat</value>
 </Values>
